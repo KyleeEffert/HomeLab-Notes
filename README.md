@@ -6,10 +6,10 @@ Summary: Setup/Created a secure private media server which turns your libray int
 Link to the project: https://budgethomelab.com/guides/jellyfin-setup-guide/
 
 <p align="center">
-<img width="50%" height="639" alt="Screenshot 2026-12-01 at 4 33 50 PM" src="https://github.com/user-attachments/assets/0f8b85e4-3d22-49da-9314-d9a5e5f988b8" />
+<img width="964" height="606" alt="Screenshot 2026-12-03 at 3 05 18 PM" src="https://github.com/user-attachments/assets/7007201f-b8ac-4e37-8ade-171873382a62" />
 </p>
 <p align="center">
-Image: Jellyfin streaming via a connected device using the hosted server.
+Image: Error: Could not create docker. Resolved: Required file change in ownership.
 </p>
 
 ### (10/27/2026)-(11/29/2026):**
@@ -24,6 +24,7 @@ I started this project, collaborating with others, to learn more about the basic
 - Struggled with inputting docker (not knowing what the docker's purpose was), but ultimately figured out that it contained the instructions to launch the Jellyfin server.
 - Logs: Got an Unhandled exception error. Fix: required a file change in ownership (chown) 
 
-
+Notes: 
 -Software
 'sudo'
+Setting up VM was easy and the intial directeions were as well. However, when the steps were not specificn to Mac or skipped intermediate steps. 
