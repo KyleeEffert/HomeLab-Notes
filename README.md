@@ -6,7 +6,7 @@ Summary: Setup/Created a secure private media server which turns your libray int
 Link to the project: https://budgethomelab.com/guides/jellyfin-setup-guide/
 
 <p align="center">
-<img width="964" height="606" alt="Screenshot 2026-12-03 at 3 05 18 PM" src="https://github.com/user-attachments/assets/7007201f-b8ac-4e37-8ade-171873382a62" />
+<img width="50%" height="606" alt="Screenshot 2026-12-03 at 3 05 18 PM" src="https://github.com/user-attachments/assets/7007201f-b8ac-4e37-8ade-171873382a62" />
 </p>
 <p align="center">
 Image: Error: Could not create docker. Resolved: Required file change in ownership.
