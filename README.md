@@ -23,3 +23,7 @@ I started this project, collaborating with others, to learn more about the basic
 **Overcomming Challenges**
 - Struggled with inputting docker (not knowing what the docker's purpose was), but ultimately figured out that it contained the instructions to launch the Jellyfin server.
 - Logs: Got an Unhandled exception error. Fix: required a file change in ownership (chown) 
+
+
+-Software
+'sudo'
